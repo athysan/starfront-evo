@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Local tooling & taste-skill cache
+.taste-skill/
+
+# Environment variables
+.env
+.env.*
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
