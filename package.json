@@ -2,6 +2,25 @@
   "name": "starfront-evo",
   "private": true,
   "version": "1.0.0",
+  "description": "Three-lane space fleet tug-of-war strategy game with 36 branching starship evolutions, command modules, orbital super weapons, 3-slot saves, and a live QA sandbox.",
+  "author": "Athysan",
+  "license": "MIT",
+  "homepage": "https://github.com/athysan/starfront-evo#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/athysan/starfront-evo.git"
+  },
+  "keywords": [
+    "space-game",
+    "strategy-game",
+    "tower-defense",
+    "tug-of-war",
+    "html5-canvas",
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
